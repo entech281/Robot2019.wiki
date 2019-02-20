@@ -1,6 +1,11 @@
 # Things to remember for palmetto
 
 * Hot glue gun and glue for sensors and pi cable
+* small screws ( #4-40 )
+* pi cable
+* pi
+* sd cards
+* dupon
 * pi camera from practice robot
 * network cables
 * gitea server, router rig
