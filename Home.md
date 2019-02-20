@@ -9,6 +9,7 @@
 * usb A, B, and micro cables
 * network cables
 * power strip
+* dupont connectors
 
 # Things to do before we go
 * all students login/push/pull from gitea
