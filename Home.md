@@ -5,7 +5,7 @@
 * pi cable
 * pi
 * sd cards
-* dupon
+* dupont male-female extensions for sensors
 * pi camera from practice robot
 * network cables
 * gitea server, router rig
