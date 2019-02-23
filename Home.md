@@ -9,7 +9,6 @@
 * pi camera from practice robot
 * network cables
 * gitea server, router rig
-* disable wifi on gitea server
 * extra sd cards with spare vision images
 * usb A, B, and micro cables
 * network cables
