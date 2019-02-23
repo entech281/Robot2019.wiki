@@ -1,6 +1,7 @@
 # Things to remember for palmetto
 
 * Hot glue gun and glue for sensors and pi cable
+* labeller
 * small screws ( #4-40 )
 * pi cable
 * pi
