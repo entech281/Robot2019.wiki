@@ -20,6 +20,4 @@
 * all students login/push/pull from gitea
 * scouting sheet
 * lateral control
-* auto-init: enable robot relative
-* periodic-init: enable field absolute
-* how to know when to stop running motor
+
